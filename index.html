@@ -38,10 +38,10 @@ button{cursor:pointer;border:0;background:none;padding:0}
 :focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
 
 /* Launch */
-#launch{overflow:hidden;background:linear-gradient(135deg,var(--primary) 0%,#2d6a4f 25%,var(--secondary) 50%,#2d6a4f 75%,var(--primary) 100%);background-size:300% 300%;animation:lflow 6s ease-in-out infinite}
-#launch::before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 30% 35%,rgba(212,160,23,.6),transparent 40%),radial-gradient(circle at 70% 65%,rgba(27,67,50,.7),transparent 42%),radial-gradient(circle at 75% 25%,rgba(242,218,172,.35),transparent 35%);animation:ldrift 4s ease-in-out infinite alternate;will-change:transform}
-@keyframes lflow{0%,100%{background-position:0% 30%}50%{background-position:100% 70%}}
-@keyframes ldrift{0%{transform:translate(-8%,-6%) rotate(0) scale(1)}100%{transform:translate(8%,6%) rotate(30deg) scale(1.1)}}
+#launch{overflow:hidden;background:linear-gradient(135deg,#2d6a4f 0%,#b8892a 22%,#1b4332 42%,#d4a017 62%,#2d6a4f 80%,#c9a24a 100%);background-size:200% 200%;animation:lflow 6s ease-in-out infinite}
+#launch::before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 30% 30%,rgba(212,160,23,.5),transparent 38%),radial-gradient(circle at 68% 62%,rgba(45,106,79,.45),transparent 40%),radial-gradient(circle at 72% 28%,rgba(242,218,172,.3),transparent 34%),radial-gradient(circle at 28% 72%,rgba(242,218,172,.25),transparent 34%);animation:ldrift 4s ease-in-out infinite alternate;will-change:transform}
+@keyframes lflow{0%,100%{background-position:0% 0%}50%{background-position:100% 100%}}
+@keyframes ldrift{0%{transform:translate(-6%,-4%) rotate(0) scale(1)}100%{transform:translate(6%,4%) rotate(20deg) scale(1.08)}}
 @media (prefers-reduced-motion:reduce){#launch,#launch::before{animation:none}}
 #launch .fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 0%,var(--bg2) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center}
 #launch img{width:278.9px;height:74.12px;object-fit:contain;opacity:0}
