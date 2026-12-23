@@ -146,6 +146,12 @@ h2{margin:0;font-size:20px;font-weight:700}
 /* Book a ride */
 .bhead{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06)}
 .bhead .lg{display:flex;justify-content:center;padding:14px 0 6px}.bhead .lg img{height:36px}
+.bhead .lg.tb{display:grid;grid-template-columns:64px 1fr 64px;align-items:center;height:82px;padding:18px 22px 0}
+.bhead .lg.tb img{justify-self:center;transform:translateY(-9px)}
+.bhead .lg.tb .ib{width:44px;height:40px;border-radius:18px}
+.bhead .lg.tb+.row{padding:14px 22px 16px}
+.bhead .lg.tb+.row .ib{justify-self:center}
+
 .bhead .row{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:6px 16px 12px;gap:8px}
 .bhead h1{margin:0;text-align:center;font-size:21px;font-weight:600}
 .bhead .ib{border-radius:50%;width:40px;height:40px}
@@ -475,7 +481,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
 
   <section class="screen" id="book" aria-label="Book a Ride">
     <div class="bhead">
-      <div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+      <div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1>Book A Ride</h1><button class="ib" data-act="home" aria-label="Close"><span class="mi">close</span></button></div>
     </div>
     <div class="wrap">
@@ -492,7 +498,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
 
   <section class="screen" id="schedule" aria-label="Schedule a Ride">
     <div class="bhead">
-      <div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+      <div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1>Schedule A Taxi</h1><button class="ib" data-act="home" aria-label="Close"><span class="mi">close</span></button></div>
     </div>
     <div class="wrap">
@@ -537,7 +543,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
 
   <section class="screen" id="taxi" aria-label="Taxi Selection">
     <div class="bhead">
-      <div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+      <div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1>Taxi Selection</h1><button class="ib" data-act="home" aria-label="Close"><span class="mi">close</span></button></div>
     </div>
     <div class="wrap" style="padding-bottom:0">
@@ -557,7 +563,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
 
   <section class="screen" id="review" aria-label="Review Booking">
     <div class="bhead">
-      <div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+      <div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1>Review Booking</h1><button class="ib" data-act="home" aria-label="Close"><span class="mi">close</span></button></div>
     </div>
     <div class="wrap" style="padding-bottom:0">
@@ -584,7 +590,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
 
   <section class="screen" id="confirmed" aria-label="Confirmation">
     <div class="bhead">
-      <div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+      <div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><span></span><h1>Confirmation</h1><button class="ib" data-act="home" aria-label="Close and go home"><span class="mi">keyboard_double_arrow_down</span></button></div>
     </div>
     <div class="wrap">
@@ -618,7 +624,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
   </section>
 
   <section class="screen" id="saved" aria-label="Saved places">
-    <div class="bhead"><div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+    <div class="bhead"><div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1>Saved Places</h1><span></span></div></div>
     <div class="wrap">
       <div class="lead" style="margin-top:6px"><h2>Where to?</h2><p>Pick one of your saved places</p></div>
@@ -628,7 +634,7 @@ button.field .chev{margin-left:auto;color:var(--disabled)}
   </section>
 
   <section class="screen" id="soon" aria-label="Coming next">
-    <div class="bhead"><div class="lg"><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"></div>
+    <div class="bhead"><div class="lg tb"><button class="ib" data-act="drawer" aria-label="Open menu"><span class="mi">menu</span></button><img data-logo src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="PrairieLink"><span></span></div>
       <div class="row"><button class="ib" data-act="back" aria-label="Back"><span class="mi">arrow_back</span></button><h1 id="soon-t">Coming next</h1><span></span></div></div>
     <div class="ph"><span class="mi">construction</span><h2>Screen coming next</h2><p>This page will be built from its FlutterFlow design.</p><div class="carry" id="carry" hidden></div></div>
   </section>
